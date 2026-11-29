@@ -11,14 +11,16 @@ export const NameColumn = () => {
 
     return (
         <span>
-            {Array.from(name, (character, index) =>
-                targetCharacters.has(character)
-                    ? (
-                        <span key={index} className="text-green-500">
-                            {character}
-                        </span>
-                    )
-                    : character,
+            {Array.from(
+                name,
+                (character, index) =>
+                    targetCharacters.has(character)
+                        ? (
+                            <span key={index} className="text-green-500">
+                                {character}
+                            </span>
+                        )
+                        : character,
             )}
         </span>
     );

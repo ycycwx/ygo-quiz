@@ -54,7 +54,7 @@ export default defineConfig([
                     maxBOF: 0,
                 },
             ],
-            '@stylistic/object-curly-spacing': 'error',
+            '@stylistic/list-style': ['error', {overrides: {'{}': {singleLine: {spacing: 'never'}}}}],
             '@stylistic/semi': ['error', 'always'],
             '@stylistic/space-in-parens': ['error', 'never'],
             '@stylistic/comma-dangle': ['error', 'always-multiline'],

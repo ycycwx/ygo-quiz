@@ -31,7 +31,7 @@
         "@eslint/eslintrc": "^3.3.7",
         "@stylistic/eslint-plugin": "^6.0.1",
         "@tailwindcss/postcss": "^4.3.5",
-        "@types/better-sqlite3": "^7.6.13",
+        "@types/better-sqlite3": "^9.0.0",
         "@types/bun": "^1.4.5",
         "@types/react": "^19.3.3",
         "@types/react-dom": "^19.3.0",
